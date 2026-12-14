@@ -1,127 +1,45 @@
-<!-- FileSafe Project -->
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
-<!-- Project Title -->
-<div align="center">
-  <h3 align="center">FileSafe</h3>
-  <p align="center">
-    FileSafe is a versatile program designed to protect and secure your files effortlessly. Below, you'll find an overview of its powerful features and capabilities.
-    <br />
-    <a href="#"><strong>Explore the docs »</strong></a>
-    <br />
-    <br />
-    <a href="#">View Demo</a>
-    ·
-    <a href="#">Report Bug</a>
-    ·
-    <a href="#">Request Feature</a>
-  </p>
-</div>
+<p align="center">
+  <img src="assets/demo.svg" width="848" alt="FileSafe console menu, locking, unlocking and settings, with a pixel art dachshund on top">
+</p>
 
-<!-- Table of Contents -->
-<details>
-  <summary>Table of Contents</summary>
-  <ol>
-    <li>
-      <a href="#about-the-project">About The Project</a>
-      <ul>
-        <li><a href="#features">Features</a></li>
-      </ul>
-    </li>
-    <li>
-      <a href="#getting-started">Getting Started</a>
-      <ul>
-        <li><a href="#installation">Installation</a></li>
-      </ul>
-    </li>
-    <li><a href="#how-to-use">How to Use</a></li>
-    <li><a href="#settings">Settings</a></li>
-    <li><a href="#security-reminder">Security Reminder</a></li>
-  </ol>
-</details>
+FileSafe is a small Windows console program that locks away the files in a folder behind a password. I made it as a learning project.
 
-<!-- About The Project -->
-## About The Project
+> [!CAUTION]
+> **Make a backup first.** Lock moves your files into one bundle in `%APPDATA%\FileSafe` and deletes the originals. The encryption has never been reviewed, so don't use it on files you can't afford to lose.
 
-![product-screenshot]
+## <img src="assets/title-features.svg" width="848" alt="Features">
 
-The FileSafe project is a robust file protection application designed to safeguard your important files. It offers a range of powerful features to ensure your data's privacy and security. Whether you want to simply hide files, encrypt them, or even secure the binary files, FileSafe has you covered.
+<img src="assets/features.svg" width="848" alt="Lock, Unlock, Password, Encrypt files, Encrypt bundle, Console menu">
 
-### Features
+## <img src="assets/title-build.svg" width="848" alt="Build it">
 
-- **Hide Files:** FileSafe can make all files within its directory invisible and inaccessible through regular file explorers.
+There is no release to download. Open `FileSafe.sln` in Visual Studio (.NET Framework 4.8) and build it.
 
-- **EncryptBinFile:** This feature encrypts the entire binary file containing the file binaries, ensuring that even if someone tries to access the binary file directly, the contents remain secure and unreadable without the correct password.
+## <img src="assets/title-use.svg" width="848" alt="How to use">
 
-- **Change Password:** Easily modify the password used to lock and unlock the hidden files for enhanced security.
+1. Put `FileSafe.exe` in the folder you want to lock and run it.
+2. The first time, choose a password.
+3. Pick **Lock** to lock the folder, including its subfolders.
+4. Pick **Unlock** and enter your password to get the files back.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+Files with `FileSafe` or `Files.bin` in their path are skipped, so don't use it in a folder with that in its name.
 
-<!-- Getting Started -->
-## Getting Started
+## <img src="assets/title-settings.svg" width="848" alt="Settings">
 
-If you want to experience the security and convenience of FileSafe, follow these simple steps to get started:
+- **Strictly Hide Files:** lock without encrypting the files.
+- **Hide and Encrypt Files:** encrypt each file before it goes into the bundle.
+- **Encrypt .bin Files:** encrypt the whole bundle.
 
-### Installation
+You can also change your password, encryption key and passphrase here.
 
-1. **Download:**
-   - Download the latest release of FileSafe from the official GitHub repository.
-
-2. **Run the Executable:**
-   - Locate the FileSafe executable file.
-   - Run the executable to launch FileSafe on your system.
-
-3. **Password Setup:**
-   - During the initial setup, you'll be prompted to set a password for locking and unlocking your hidden files. Ensure you choose a strong and memorable password for maximum security.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- How to Use -->
-## How to Use
-
-FileSafe provides a straightforward user interface with the following key features:
-
-- **Lock:** This feature hides all files within the directory where the FileSafe executable is placed. It makes them invisible and inaccessible through regular file explorers.
-
-- **Unlock:** Use this feature to access your hidden files. You'll be prompted to enter the correct password set during the initial setup. Once the correct password is provided, all hidden files become visible and accessible again.
-
-- **Change Password:** Easily modify your password by accessing the "Change Password" option within FileSafe.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- Settings -->
-## Settings
-
-FileSafe offers three settings to customize your file protection preferences:
-
-- **Strictly Hide Files:** Select this option to only hide the files within the directory without encrypting them. The files remain in their original state.
-
-- **Hide and Encrypt Files:** This option not only hides the selected files but also encrypts them using a secure encryption algorithm, providing a higher level of security for your sensitive data.
-
-- **EncryptBinFile:** By choosing this option, FileSafe encrypts the entire binary file containing the file binaries, ensuring the contents remain secure and unreadable without the correct password.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- Security Reminder -->
-## Security Reminder
+## <img src="assets/title-security.svg" width="848" alt="Security">
 
 Remember to keep your password secure and avoid sharing it with unauthorized individuals. If you forget your password, it might be impossible to recover the hidden files, especially if they are encrypted. So, always keep a backup of important files outside of FileSafe if needed.
 
-Enjoy using FileSafe to protect your valuable files and maintain your privacy!
+## <img src="assets/title-license.svg" width="848" alt="License">
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+MIT, see [LICENSE](LICENSE).
 
-[contributors-shield]: https://img.shields.io/github/contributors/BitMap7487/FileSafe.svg?style=for-the-badge
-[contributors-url]: https://img.shields.io/github/contributors/BitMap7487/FileSafe
-[forks-shield]: https://img.shields.io/github/forks/BitMap7487/FileSafe.svg?style=for-the-badge
-[forks-url]: https://github.com/BitMap7487/FileSafe/network/members
-[stars-shield]: https://img.shields.io/github/stars/BitMap7487/FileSafe.svg?style=for-the-badge
-[stars-url]: https://github.com/BitMap7487/FileSafe/stargazers
-[issues-shield]: https://img.shields.io/github/issues/BitMap7487/FileSafe.svg?style=for-the-badge
-[issues-url]: https://github.com/BitMap7487/FileSafe/issues
-[license-shield]: https://img.shields.io/github/license/BitMap7487/FileSafe.svg?style=for-the-badge
-[license-url]: https://github.com/BitMap7487/FileSafe/blob/master/LICENSE.txt
-[product-screenshot]: https://cdn.discordapp.com/attachments/1074327722513408010/1147970827258708049/FileSafe.gif
+<p align="center">
+  <a href="https://github.com/BitMap7487"><img src="assets/footer.svg" width="360" alt="More on my profile"></a>
+</p>
